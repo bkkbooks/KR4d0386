@@ -1,0 +1,21 @@
+canonical_identifier: bkk:krp/KR4d0386/WYG/v1/juan/4
+seq: 4
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 道州台衣詩集原序道州台衣云者短而不佳之謂也台衣可着道州者不可著台衣可賣道州者不可賣不可著不可賣謂之短而不佳也亦宜侏儒着戱衫徘優夷練裙觀者適以捧腹今詩類是故曰台衣嗟乎學詩四十年吟咏数千首求其優柔和平哀樂中節可以詔将來而有闗乎世教者盖百不一二也但其間所以有可存者則以感時對物撫景傷情於􅄔不恤緯之心彼黍離離之懷非此無以自託有不可已者在焉是則猶有取也詩凢三變丙午歸田為一變壬子渡江為一變庚午泛舟赤壁又一變二十七年間凢三變数千首中刪餘僅二百暇日取刪稾更閲之猶未盡愜意初况望追風雅之萬一乎然則詩難矣哉安得不以道州台衣名宋逋臣柴望識
+  hash: sha256:05fda2bf77a3f52b07733fd6759292d70fe1d5d77fad85af433f9fc2201bcb0a
+  markers:
+  - {type: page-break, offset: 0, content: '', id: KR4d0386_WYG_004-1a, image: WYG1187/WYG1187-0493a.png}
+metadata:
+  title: 秋堂集
+  edition:
+    short: WYG
+    label: 【四庫全書・文淵閣】
+  date: '2015-08-25 00:07:03.538919'
+  juan_title: 原序
+  source:
+    repository: kanripo
+    path: KR4d0386/KR4d0386_004.txt
+hash: sha256:beb5672fec2d0215ecfe0d0f31dfe0a95a21561c583624202cc4cf422f7c11c9

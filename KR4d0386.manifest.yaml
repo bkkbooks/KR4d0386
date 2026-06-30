@@ -1,0 +1,88 @@
+canonical_identifier: bkk:krp/KR4d0386/v1
+canonical_location: https://kanripo.org/bkk/KR4d0386/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+metadata:
+  title: 秋堂集
+  date: '2015-08-25 00:07:03.538919'
+  source:
+    repository: kanripo
+    path: KR4d0386
+  base_edition: WYG
+  edition:
+    short: bkk
+entity_encoding:
+  identifier: bkk:encoding/kanripo-pua-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+editions:
+- short: WYG
+  label: 【四庫全書・文淵閣】
+assets:
+  parts:
+  - {seq: 0, filename: KR4d0386_000.yaml, hash: 'sha256:ab005b2261e3afeea36c3e82710a4348a41ab10c47fe613b0d2cdee05f6e1033'}
+  - {seq: 1, filename: KR4d0386_001.yaml, hash: 'sha256:f32e24f13beef0ba2eeabc1c8348680b060bdb48f0d0c4ae469c8f71b7108da9'}
+  - {seq: 2, filename: KR4d0386_002.yaml, hash: 'sha256:adae105586a4245ea506cc04e7f93a0d456df85d8d3e603783efa06e7fcb58a9'}
+  - {seq: 3, filename: KR4d0386_003.yaml, hash: 'sha256:1f2c6899441ce5e39cd54fe9f3cb7f644fe2db80fef6bfddd59ca97c9453391e'}
+  - {seq: 4, filename: KR4d0386_004.yaml, hash: 'sha256:59995b9665487035eae26d8ef02df2d74ffdafeecc55dc3088f2d3df589f06e2'}
+  markers:
+  - {seq: 0, role: markers, filename: assets/KR4d0386_000.markers.yaml, hash: 'sha256:2cebbfc6f1ea92472399e6cc949f8b7655e7c5f272c21f722460557c02677d2f'}
+  - {seq: 1, role: markers, filename: assets/KR4d0386_001.markers.yaml, hash: 'sha256:783a0a03b5fd1617ed1f5d08bb68933ab32826e57c0e7a13bb792337fbec569f'}
+  - {seq: 2, role: markers, filename: assets/KR4d0386_002.markers.yaml, hash: 'sha256:1bc4b4479e341f8c288b6a6a5b478e862cfc22c12fab62f5457931123f414519'}
+  - {seq: 3, role: markers, filename: assets/KR4d0386_003.markers.yaml, hash: 'sha256:8471153e2c7d48b16bb13facb16d6df115093e15e15cdc1c317ed39dc3a5ef1e'}
+  - {seq: 4, role: markers, filename: assets/KR4d0386_004.markers.yaml, hash: 'sha256:3c9934637d79381c7511215052c9cb965aed35237db573582b114b9ecd64460b'}
+table_of_contents:
+- ref:
+    seq: 0
+    marker_id: KR4d0386_WYG_000-1a
+    span:
+    - body
+    - 0
+    - 330
+  label: 提要
+  type: section
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR4d0386_WYG_001-1a
+    span:
+    - body
+    - 0
+    - 4529
+  label: 卷一
+  type: section
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR4d0386_WYG_002-1a
+    span:
+    - body
+    - 0
+    - 2694
+  label: 卷二
+  type: section
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR4d0386_WYG_003-1a
+    span:
+    - body
+    - 0
+    - 1508
+  label: 宋國史秋堂柴公墓誌銘
+  type: section
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR4d0386_WYG_004-1a
+    span:
+    - body
+    - 0
+    - 259
+  label: 原序
+  type: section
+  level: 1
+hash: sha256:ec2f980ce88e4b96cff1472b87c8e413d9f5646d47a7a543199789e90b2863ad
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e
